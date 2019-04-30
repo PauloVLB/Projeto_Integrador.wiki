@@ -1,0 +1,1 @@
+Após a inicialização do Talker, visualize os nós em execução utilizando o rqt_graph;
